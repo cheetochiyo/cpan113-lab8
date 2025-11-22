@@ -20,3 +20,8 @@ console.log(jsonObj);
 let { name, courses } = student;
 console.log(name);
 console.log(courses);
+
+let scores = [58, 29, 87, 98];
+let [first, second] = scores;
+console.log(first);
+console.log(second);
