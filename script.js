@@ -10,6 +10,9 @@ let student = {
     addCourse: function() {
         (courses.push("WRIT 100"));
     },
+    totalCourses: function() {
+        (console.log(courses.length));
+    }
 }
 
 //Part 2
