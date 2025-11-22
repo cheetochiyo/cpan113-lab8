@@ -3,4 +3,5 @@ let student = {
     name: "Keziah",
     age: 21,
     enrolled: true,
+    courses: ["CPAN 113", "CPAN 111", "WRIT 120"],
 }
