@@ -4,4 +4,7 @@ let student = {
     age: 21,
     enrolled: true,
     courses: ["CPAN 113", "CPAN 111", "WRIT 120"],
+    info: function() {
+        console.log("Name: " + this.name, "Age: " + this.age);
+    }
 }
