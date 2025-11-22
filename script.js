@@ -1,4 +1,4 @@
-//Part 1
+//Part 1 & 5
 let student = {
     name: "Keziah",
     age: 21,
