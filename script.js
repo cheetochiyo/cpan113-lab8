@@ -30,3 +30,7 @@ console.log(second);
 let copiedstudent = {...student};
 let modifiedstudent = {...copiedstudent, graduationYear: 2028};
 console.log(modifiedstudent);
+
+let moreCourses = ["CPAN 134", "CPAN 116", "CPAN 133"];
+let combinedCourses = [...courses, ...moreCourses];
+console.log(combinedCourses);
