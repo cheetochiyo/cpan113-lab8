@@ -25,3 +25,8 @@ let scores = [58, 29, 87, 98];
 let [first, second] = scores;
 console.log(first);
 console.log(second);
+
+//Part 4
+let copiedstudent = {...student};
+let modifiedstudent = {...copiedstudent, graduationYear: 2028};
+console.log(modifiedstudent);
