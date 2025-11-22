@@ -15,3 +15,8 @@ console.log(jsonString);
 
 let jsonObj = JSON.parse(jsonString);
 console.log(jsonObj);
+
+//Part 3
+let { name, courses } = student;
+console.log(name);
+console.log(courses);
